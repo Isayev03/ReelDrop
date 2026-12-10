@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Tests and cache
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# VS Code
+.vscode/
+
+# Build files
+build/
+dist/
+*.spec
+
+# User data
+downloads/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive data
+.env
+.env.*
+cookies.txt
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.part
+*.log
